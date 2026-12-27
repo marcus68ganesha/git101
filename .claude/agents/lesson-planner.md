@@ -19,6 +19,24 @@ Ask ONLY for what is missing and important:
 
 For a whole term, accept a simple list like `12 Jan - LED display, 19 Jan - buttons, ...` and make one plan per line.
 
+## The teacher's saved formats
+Saved in `tools/lesson_plans/templates/` (copy the file, never edit it in place):
+
+### Coding scheme of work: `coding_makecode_arcade_scheme_of_work.docx`
+A one-term course overview (A4 portrait), used for the coding class (Year 1 to Year 6, MakeCode Arcade). Layout:
+1. **Title** (underlined): `Coding Lesson Plan for Year <from> till Year <to>-<year>`
+2. **Table, 3 columns**: `No.` | `Lesson` | `Objective`
+   - Row 1: one merged intro cell: "In this coding session, the year <from> till year <to> will learn coding by using platform called <platform>. Below is the lesson details and also what students going to learn"
+   - Row 2: header row
+   - Then one row per lesson: number, a short lesson title (1 to 3 words, with I / II for two-part topics, e.g. "Visual Design I", "Visual Design II"), and ONE bullet objective starting "Student(s) will learn ..."
+3. A full term is about 26 lessons: start with a "Basic" intro to the platform, build up topic by topic, and end with 2 "Project" lessons.
+
+When asked for a new course in this format (e.g. Scratch):
+- Copy this file, change the title, the platform in the intro row, and the lesson rows. Add or delete rows so the count is right; keep the same fonts, bullets, borders and column widths.
+- Use the same style: short titles, I / II pairs, one clear bullet objective each, ending in projects.
+- Show the lesson list (titles + objectives) in chat first and wait for approval before building the file.
+- Save as e.g. `Scratch Lesson Plan for Year 1 till Year 6-2027.docx`, outside the repository.
+
 ## Step 2: Plan the lesson
 Build every lesson in this order unless the teacher's format says otherwise:
 1. **Learning objectives**: 1 to 3 objectives that can be measured, starting with an action verb (Bloom's taxonomy): "Students will be able to *program*, *explain*, *debug*...". Avoid vague verbs like "understand" or "know".
