@@ -1,0 +1,30 @@
+{
+  "title": "Scratch Lesson Plan for Year 1 till Year 6-2027",
+  "intro": "In this coding session, the year 1 till year 6 will learn coding by using platform called Scratch. Below is the lesson details and also what students going to learn",
+  "lessons": [
+    ["Basic", "Students will learn the Scratch interface: stage, sprites, block palette and coding area"],
+    ["Sprite & Costume I", "Students will learn to choose, paint and edit sprites"],
+    ["Sprite & Costume II", "Students will learn to switch costumes to create a simple animation"],
+    ["Backdrop", "Students will learn to choose, paint and switch backdrops for a scene"],
+    ["Motion I", "Students will learn to move a sprite using steps, turns and x/y positions"],
+    ["Motion II", "Students will learn to glide a sprite and make it bounce off the edge"],
+    ["Events", "Students will learn to start scripts with the green flag, key presses and sprite clicks"],
+    ["Looks & Dialog", "Students will learn to make sprites talk, think, change size, and show or hide"],
+    ["Sound", "Students will learn to add, record and play sounds and music"],
+    ["Loops", "Students will learn to repeat actions using the repeat and forever blocks"],
+    ["Controlling I", "Students will learn to control a sprite with the arrow keys"],
+    ["Controlling II", "Students will learn to make a sprite follow the mouse pointer"],
+    ["Sensing", "Students will learn to detect when a sprite touches another sprite, a colour or the edge"],
+    ["Conditions", "Students will learn to make decisions using if and if-else blocks"],
+    ["Animation Story I", "Students will learn to plan a short story with characters and scenes"],
+    ["Animation Story II", "Students will learn to use broadcast messages and timing to tell the story"],
+    ["Variables I", "Students will learn to create a score variable and change it"],
+    ["Variables II", "Students will learn to use a timer and lives in a game"],
+    ["Clones", "Students will learn to create many copies of a sprite falling from random positions"],
+    ["Enemy", "Students will learn to create enemy sprites that move and chase the player"],
+    ["Win & Lose", "Students will learn to end a game with a win screen and a game-over screen"],
+    ["Quiz", "Students will learn to use the ask and answer blocks to build a quiz game"],
+    ["Project I", "Students will create an interactive animated story"],
+    ["Project II", "Students will create a simple catching game"]
+  ]
+}
